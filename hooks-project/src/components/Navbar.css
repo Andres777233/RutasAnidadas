@@ -1,0 +1,11 @@
+.app-navbar {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  margin-bottom: 16px;
+}
+
+.app-navbar a {
+  text-decoration: none;
+  color: #000;
+}
